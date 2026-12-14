@@ -3,6 +3,8 @@ import { EmailIcon, WhatsAppIcon } from "./ContactIcons";
 
 export default function Contact({ t }) {
   const c = t.contact;
+  const dhaka = SITE_CONFIG.contact.offices.dhaka;
+  const london = SITE_CONFIG.contact.offices.london;
   const methods = [
     {
       id: "phone",
@@ -60,92 +62,132 @@ export default function Contact({ t }) {
           <p className="mt-3 text-base text-[#2C3748]">{c.intro}</p>
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-12">
-          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
-            {methods.map((method) => (
-              <article
-                key={method.id}
-                className="contact-card motion-rise flex min-h-[180px] flex-col rounded-lg border border-[#E2E6ED] bg-white p-5 transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-[#B8964F] hover:shadow-md"
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {methods.map((method) => (
+            <article
+              key={method.id}
+              className="contact-card motion-rise flex min-h-[180px] flex-col rounded-lg border border-[#E2E6ED] bg-white p-5 shadow-xs transition-[transform,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-[#B8964F] hover:shadow-md"
+            >
+              <h3 className="text-xs font-semibold uppercase tracking-wider text-[#526075]">
+                {method.label}
+              </h3>
+              <p
+                dir={
+                  method.id === "phone" || method.id === "email"
+                    ? "ltr"
+                    : undefined
+                }
+                className={`mt-3 text-sm leading-relaxed text-[#526075] ${
+                  method.id === "phone"
+                    ? "text-base font-bold text-[#112442] sm:text-lg"
+                    : method.id === "email"
+                      ? "break-all font-semibold text-[#112442]"
+                      : ""
+                }`}
               >
-                <h3 className="text-xs font-semibold uppercase tracking-wider text-[#526075]">
-                  {method.label}
-                </h3>
-                <p
-                  dir={
-                    method.id === "phone" || method.id === "email"
-                      ? "ltr"
-                      : undefined
-                  }
-                  className={`mt-3 text-sm leading-relaxed text-[#526075] ${
-                    method.id === "phone"
-                      ? "text-base font-bold text-[#112442] sm:text-lg"
-                      : method.id === "email"
-                        ? "break-all font-semibold text-[#112442]"
-                        : ""
-                  }`}
-                >
-                  {method.details}
-                </p>
-                <a
-                  href={method.href}
-                  target={method.external ? "_blank" : undefined}
-                  rel={method.external ? "noopener noreferrer" : undefined}
-                  className="group mt-auto inline-flex min-h-[42px] w-fit items-center justify-center gap-2 rounded-md bg-[#112442] px-4 py-2 text-sm font-semibold text-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#1A3560] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B8964F]"
-                >
-                  {method.id === "whatsapp" && (
-                    <WhatsAppIcon className="h-5 w-5 shrink-0" />
-                  )}
-                  {method.id === "email" && (
-                    <EmailIcon className="h-5 w-5 shrink-0" />
-                  )}
-                  <span>{method.action}</span>
-                  {method.external && (
-                    <>
-                      <span
-                        aria-hidden="true"
-                        className="transition-transform duration-300 group-hover:translate-x-1"
-                      >
-                        ↗
-                      </span>
-                      <span className="sr-only">({c.opensInNewTab})</span>
-                    </>
-                  )}
-                </a>
-              </article>
-            ))}
-          </div>
+                {method.details}
+              </p>
+              <a
+                href={method.href}
+                target={method.external ? "_blank" : undefined}
+                rel={method.external ? "noopener noreferrer" : undefined}
+                className="group mt-auto inline-flex min-h-[42px] w-fit items-center justify-center gap-2 rounded-md bg-[#112442] px-4 py-2 text-sm font-semibold text-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#1A3560] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B8964F]"
+              >
+                {method.id === "whatsapp" && (
+                  <WhatsAppIcon className="h-5 w-5 shrink-0" />
+                )}
+                {method.id === "email" && (
+                  <EmailIcon className="h-5 w-5 shrink-0" />
+                )}
+                <span>{method.action}</span>
+                {method.external && (
+                  <>
+                    <span
+                      aria-hidden="true"
+                      className="transition-transform duration-300 group-hover:translate-x-1"
+                    >
+                      ↗
+                    </span>
+                    <span className="sr-only">({c.opensInNewTab})</span>
+                  </>
+                )}
+              </a>
+            </article>
+          ))}
+        </div>
 
-          <div className="flex flex-col justify-between overflow-hidden rounded-lg border border-[#E2E6ED] bg-[#F5F6F8] lg:col-span-5">
-            <img
-              src={SITE_CONFIG.images.chambers.src}
-              alt={c.imageAlt}
-              width={SITE_CONFIG.images.chambers.width}
-              height={SITE_CONFIG.images.chambers.height}
-              loading="lazy"
-              className="aspect-[16/9] w-full object-cover"
-            />
-            <div className="flex flex-1 flex-col justify-between p-6">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#526075]">
-                  {c.items.addressLabel}
-                </p>
-                <address className="mt-2 not-italic text-base font-medium leading-relaxed text-[#112442]">
-                  {c.items.addressValue}
-                </address>
-              </div>
-              <div className="mt-5">
+        <div className="mt-14">
+          <h3 className="font-heading text-xl font-bold text-[#112442] sm:text-2xl">
+            {c.locationsHeading}
+          </h3>
+          <div className="mt-5 grid gap-5 md:grid-cols-2">
+            <article className="rounded-xl border border-[#E2E6ED] bg-[#F7F5F0] p-6 sm:p-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7A5D22]">
+                {c.dhakaOffice}
+              </p>
+              <h4 className="mt-3 text-lg font-bold text-[#112442]">
+                {c.items.addressLabel}
+              </h4>
+              <address className="mt-2 min-h-14 not-italic text-base leading-relaxed text-[#2C3748]">
+                {dhaka.address}
+              </address>
+              <a
+                href={SITE_CONFIG.contact.mapsHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-[#112442] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1A3560]"
+              >
+                <span>{c.items.directionsAction}</span>
+                <span aria-hidden="true">↗</span>
+                <span className="sr-only">({c.opensInNewTab})</span>
+              </a>
+            </article>
+
+            <article className="rounded-xl border border-[#B8964F]/60 bg-white p-6 shadow-md shadow-[#112442]/5 sm:p-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7A5D22]">
+                {c.londonOffice}
+              </p>
+              <address className="mt-3 min-h-14 not-italic text-lg font-semibold leading-relaxed text-[#112442]">
+                {london.address}
+              </address>
+              <div className="mt-5 grid gap-3 border-t border-[#E2E6ED] pt-5 text-sm">
                 <a
-                  href={SITE_CONFIG.contact.mapsHref}
+                  href={london.phoneHref}
+                  dir="ltr"
+                  className="inline-flex min-h-[36px] items-center gap-2 font-semibold text-[#112442] hover:text-[#7A5D22]"
+                >
+                  <span className="text-[#526075]">{c.items.phoneLabel}:</span>
+                  {london.phoneDisplay}
+                </a>
+                <a
+                  href={london.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-[#112442] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1A3560]"
+                  className="inline-flex min-h-[36px] items-center gap-2 font-semibold text-[#112442] hover:text-[#7A5D22]"
                 >
-                  <span>{c.items.directionsAction}</span>
-                  <span aria-hidden="true">↗</span>
+                  <WhatsAppIcon className="h-4 w-4 shrink-0" />
+                  {c.items.whatsappAction}
                   <span className="sr-only">({c.opensInNewTab})</span>
                 </a>
+                <a
+                  href={london.emailHref}
+                  className="inline-flex min-h-[36px] items-center gap-2 break-all font-semibold text-[#112442] hover:text-[#7A5D22]"
+                >
+                  <EmailIcon className="h-4 w-4 shrink-0" />
+                  {london.email}
+                </a>
               </div>
-            </div>
+              <a
+                href={london.mapsHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-[#112442]/25 bg-white px-4 py-2.5 text-sm font-semibold text-[#112442] transition-colors hover:border-[#112442] hover:bg-[#F7F5F0]"
+              >
+                <span>{c.items.directionsAction}</span>
+                <span aria-hidden="true">↗</span>
+                <span className="sr-only">({c.opensInNewTab})</span>
+              </a>
+            </article>
           </div>
         </div>
       </div>

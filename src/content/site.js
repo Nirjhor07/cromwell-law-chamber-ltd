@@ -4,13 +4,13 @@
  */
 
 export const SITE_CONFIG = {
-  // Set productionDomain (e.g. "https://mirzalawassociates.com") once confirmed by the client.
+  // Set productionDomain once the Cromwell Law Chambers Ltd domain is confirmed.
   // Leave empty during pre-launch so no placeholder domain is emitted in metadata.
   productionDomain: "",
   logo: {
-    src: "/brand/logo.png",
-    width: 500,
-    height: 500,
+    src: "/logo final.png",
+    width: 764,
+    height: 327,
   },
   images: {
     hero: {
@@ -41,12 +41,27 @@ export const SITE_CONFIG = {
     phoneDisplay: "+880 1886335544",
     phoneHref: "tel:+8801886335544",
     whatsappHref: "https://wa.me/8801886335544",
-    email: "mirzalawassociates7@gmail.com",
-    emailHref: "mailto:mirzalawassociates7@gmail.com",
+    email: "cromwellppr@gmail.com || cromwellppr2@gmail.com",
+    emailHref: "mailto:cromwellppr2@gmail.com",
     // Client verification required: confirm the exact Facebook page URL before launch.
-    facebookHref: "https://www.facebook.com/",
+    facebookHref: "https://www.facebook.com/share/1CTrq1tARr/",
     mapsHref:
       "https://www.google.com/maps/search/?api=1&query=Green+City+Regency%2C+26-27+Kakrail%2C+Dhaka-1000",
+    offices: {
+      dhaka: {
+        address: "Green City Regency, Level 11; 26–27 Kakrail, Dhaka-1000.",
+      },
+      london: {
+        address: "100 Mile End Road, London E1 4UN, United Kingdom",
+        phoneDisplay: "+44 7506 122189",
+        phoneHref: "tel:+447506122189",
+        whatsappHref: "https://wa.me/447506122189",
+        email: "cromwellppr2@gmail.com",
+        emailHref: "mailto:cromwellppr2@gmail.com",
+        mapsHref:
+          "https://www.google.com/maps/search/?api=1&query=100+Mile+End+Road%2C+London+E1+4UN%2C+United+Kingdom",
+      },
+    },
   },
   sectionIds: {
     about: "about",

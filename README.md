@@ -1,6 +1,6 @@
-# Mirza Law Associates — Bilingual Website
+# Cromwell Law Chambers Ltd — Bilingual Website
 
-Static bilingual (English & Bangla) website for **Mirza Law Associates**, built with Next.js App Router (JavaScript) and Tailwind CSS, configured for static export (`output: 'export'`).
+Static bilingual (English & Bangla) website for **Cromwell Law Chambers Ltd**, built with Next.js App Router (JavaScript) and Tailwind CSS, configured for static export (`output: 'export'`). The site's primary focus is UK visa and immigration law, with additional practice areas and offices in London and Dhaka.
 
 ## Prerequisites
 
@@ -40,7 +40,7 @@ Deploy the contents of `out/` to any static host (Netlify, Vercel static, Cloudf
 ## Content & Translation Editing
 
 All editable copy, contact details, and navigation targets are centralized in:
-- `src/content/site.js` — Phone, WhatsApp, Email, Facebook URL, Google Maps link, image paths, and `productionDomain`.
+- `src/content/site.js` — Office addresses and contact details, Facebook URL, Google Maps links, image paths, and `productionDomain`.
 - `src/content/translations.js` — Complete English (`en`) and Bangla (`bn`) copy, practice areas, chairman section, and disclaimers.
 
 ## Replacing the Chairman Portrait
@@ -51,12 +51,12 @@ All editable copy, contact details, and navigation targets are centralized in:
 
 ## Updating the Logo & Favicons
 
-- The supplied logo lives at `public/brand/logo.png`. Keep its aspect ratio intact and display it on a light background.
+- The supplied Cromwell logo lives at `public/logo final.png`. Keep its aspect ratio intact and display it on a light background.
 - App Router icon files live at `src/app/favicon.ico`, `src/app/icon.png`, and `src/app/apple-icon.png`. Replace these files if the brand mark changes.
 
 ## Production Domain & SEO Metadata
 
-Before launch, set `productionDomain` in `src/content/site.js` (for example, `"https://mirzalawassociates.com"`). Leaving it empty prevents placeholder domains from appearing in published metadata. Once set, `src/content/metadata.js` will automatically emit canonical URLs, `hreflang` alternates (`en`, `bn`), and Open Graph URLs.
+Before launch, set `productionDomain` in `src/content/site.js` to the confirmed firm domain. Leaving it empty prevents placeholder domains from appearing in published metadata. Once set, `src/content/metadata.js` will automatically emit canonical URLs, `hreflang` alternates (`en`, `bn`), and Open Graph URLs.
 
 ## Image Licensing
 
@@ -67,5 +67,5 @@ See `IMAGE-CREDITS.md` for full source URLs, photographers, and license details 
 1. **Chairman Details:** Confirm the Chairman's exact English name, approved Bengali spelling, role/title, and any regulatory credentials to publish.
 2. **Chairman Portrait:** Supply the actual approved photograph for `public/images/chairman.jpg` and confirm permission to publish.
 3. **Legal & Bengali Copy Review:** Have a qualified lawyer and fluent Bengali reviewer approve all English and Bangla copy, practice-area descriptions, and disclaimers.
-4. **Contact & Facebook URL:** Confirm the exact Facebook page URL (currently linked to `https://www.facebook.com/` as a placeholder until the firm's page slug is provided), phone, WhatsApp, email, and Dhaka office address.
+4. **Contact Details:** Confirm the phone, WhatsApp, email, Facebook page URL, and London and Dhaka office details before launch.
 5. **Production Domain & Optional Additions:** Confirm the production domain, and supply office hours or a privacy policy if you wish to add them later.

@@ -7,13 +7,13 @@ export default function Chairman({ t }) {
     <section
       id={SITE_CONFIG.sectionIds.chairman}
       aria-labelledby="chairman-heading"
-      className="scroll-mt-20 border-b border-[#E2E6ED] bg-[#F5F6F8]"
+      className="scroll-mt-20 border-b border-[#E2E6ED] bg-[#F7F5F0]"
     >
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
         <div className="motion-rise grid items-center gap-10 rounded-xl border border-[#E2E6ED] bg-white p-6 shadow-xs sm:p-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             {portraitSrc ? (
-              <div className="overflow-hidden rounded-lg border border-[#E2E6ED] bg-[#F5F6F8]">
+              <div className="overflow-hidden rounded-lg border border-[#E2E6ED] bg-[#F7F5F0]">
                 <img
                   src={portraitSrc}
                   alt={t.chairman.portraitAlt}
@@ -26,7 +26,7 @@ export default function Chairman({ t }) {
             ) : (
               <div
                 aria-label={t.chairman.placeholderBadge}
-                className="flex aspect-[4/5] w-full flex-col items-center justify-center rounded-lg border border-dashed border-[#B8964F] bg-[#F5F6F8] p-6 text-center"
+                className="flex aspect-[4/5] w-full flex-col items-center justify-center rounded-lg border border-dashed border-[#B8964F] bg-[#F7F5F0] p-6 text-center"
               >
                 <div className="flex h-20 w-20 items-center justify-center rounded-full border border-[#E2E6ED] bg-white p-3 shadow-xs">
                   <img

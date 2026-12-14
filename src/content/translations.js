@@ -1,5 +1,5 @@
 /**
- * Bilingual translations for Mirza Law Associates (English and Bangla).
+ * Bilingual translations for Cromwell Law Chambers Ltd (English and Bangla).
  * All copy is subject to client and qualified legal review before publication.
  */
 
@@ -7,16 +7,16 @@ export const TRANSLATIONS = {
   en: {
     lang: "en",
     localeName: "English",
-    firmName: "Mirza Law Associates",
-    logoAlt: "Mirza Law Associates shield emblem",
+    firmName: "Cromwell Law Chambers Ltd",
+    logoAlt: "Cromwell Law Chambers Ltd logo",
     skipToContent: "Skip to main content",
     metadata: {
-      title: "Mirza Law Associates | Legal Guidance in Dhaka",
+      title: "Cromwell Law Chambers Ltd | UK Visa & Immigration Law",
       description:
-        "Mirza Law Associates is a Dhaka-based law firm supporting clients with immigration, human rights, civil, criminal, and revenue-related legal matters.",
-      ogTitle: "Mirza Law Associates",
+        "Cromwell Law Chambers Ltd provides focused guidance on UK visa and immigration matters, alongside human rights, civil, criminal, and revenue law services.",
+      ogTitle: "Cromwell Law Chambers Ltd",
       ogDescription:
-        "Legal guidance with clarity and care. Immigration, human rights, civil, criminal, and revenue-related legal matters in Dhaka.",
+        "Focused guidance on UK visa and immigration law, with additional support across human rights, civil, criminal, and revenue law.",
     },
     nav: {
       label: "Primary navigation",
@@ -34,12 +34,12 @@ export const TRANSLATIONS = {
       banglaLabel: "বাংলা",
     },
     hero: {
-      eyebrow: "Mirza Law Associates",
-      heading: "Legal guidance with clarity and care",
-      body: "Supporting clients with immigration, human rights, civil, criminal and revenue-related legal matters.",
-      primaryCta: "Call us",
-      secondaryCta: "WhatsApp",
-      emailCta: "Email us",
+      eyebrow: "UK Visa & Immigration Law",
+      heading: "Clarity for your next step in the UK",
+      body: "Cromwell Law Chambers Ltd provides focused guidance on UK visa and immigration matters, alongside a wider practice in human rights, civil, criminal and revenue law.",
+      primaryCta: "Call our London office",
+      secondaryCta: "WhatsApp our team",
+      emailCta: "Email our London office",
       imageAlt:
         "Classical courthouse facade with stone columns representing institutional legal architecture",
     },
@@ -47,7 +47,7 @@ export const TRANSLATIONS = {
       eyebrow: "Overview",
       heading: "About the firm",
       intro:
-        "Mirza Law Associates is a Dhaka-based legal services firm committed to providing reliable, ethical and comprehensive assistance to individuals and businesses.",
+        "Cromwell Law Chambers Ltd supports individuals and businesses through its offices in London and Dhaka, with a primary focus on UK visa and immigration law.",
       leadership:
         "The firm is led by Barrister Mirza Zillur Rahman, a Barrister-at-Law from The Honourable Society of Lincoln’s Inn, UK, and a Member of the Bar Council of England & Wales.",
       approachHeading: "Our approach",
@@ -67,15 +67,16 @@ export const TRANSLATIONS = {
       eyebrow: "Areas of Practice",
       heading: "Practice Areas",
       intro:
-        "Every legal matter has its own facts and requirements. We offer guidance across these areas to help clients understand the relevant process, their options and possible next steps.",
+        "UK visa and immigration law is our primary focus. We also continue to advise on human rights, civil, criminal and revenue-related matters.",
+      primaryLabel: "Primary focus",
       cta: "Contact us about your matter",
       imageAlt: "Open law book and wooden gavel on a legal desk",
       items: [
         {
           id: "immigration",
-          title: "Immigration Law",
+          title: "UK Visa & Immigration Law",
           description:
-            "Guidance on immigration questions, documentation, applications and related procedures, with attention to the rules that apply to your circumstances.",
+            "Focused guidance on UK visa and immigration questions, applications, supporting documents and related procedures, tailored to the requirements of your circumstances.",
         },
         {
           id: "human-rights",
@@ -113,13 +114,16 @@ export const TRANSLATIONS = {
       placeholderBadge: "Portrait pending client approval",
       placeholderNote:
         "A verified photograph of the Chairman will be placed here upon client approval.",
-      portraitAlt: "Portrait of Barrister Mirza Zillur Rahman, Chairman of Mirza Law Associates",
+      portraitAlt: "Portrait of Barrister Mirza Zillur Rahman, Chairman of Cromwell Law Chambers Ltd",
     },
     contact: {
       eyebrow: "Get in Touch",
-      heading: "Contact & Office Location",
+      heading: "Contact & Office Locations",
       intro:
-        "Reach out directly by phone, WhatsApp, or email, or visit our office in Kakrail, Dhaka.",
+        "Contact our London or Dhaka office by phone, WhatsApp or email, or visit us at either location.",
+      locationsHeading: "Our offices",
+      dhakaOffice: "Dhaka Office",
+      londonOffice: "London Office",
       opensInNewTab: "opens in a new tab",
       items: {
         phoneLabel: "Phone",
@@ -144,23 +148,23 @@ export const TRANSLATIONS = {
       disclaimerHeading: "Legal Notice",
       disclaimer:
         "The information on this website is for general awareness and is not personal legal advice. Consult a qualified lawyer about your specific circumstances.",
-      copyright: "Mirza Law Associates. All rights reserved.",
+      copyright: "Cromwell Law Chambers Ltd. All rights reserved.",
     },
   },
 
   bn: {
     lang: "bn",
     localeName: "বাংলা",
-    firmName: "মির্জা ল’ অ্যাসোসিয়েটস",
-    logoAlt: "মির্জা ল’ অ্যাসোসিয়েটস-এর প্রতীক",
+    firmName: "Cromwell Law Chambers Ltd",
+    logoAlt: "Cromwell Law Chambers Ltd-এর লোগো",
     skipToContent: "মূল বিষয়বস্তুতে যান",
     metadata: {
-      title: "মির্জা ল’ অ্যাসোসিয়েটস | ঢাকায় আইনগত সহায়তা",
+      title: "Cromwell Law Chambers Ltd | যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন",
       description:
-        "মির্জা ল’ অ্যাসোসিয়েটস ঢাকাভিত্তিক একটি আইন প্রতিষ্ঠান। ইমিগ্রেশন, মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব-সংক্রান্ত বিষয়ে আইনগত সহায়তা।",
-      ogTitle: "মির্জা ল’ অ্যাসোসিয়েটস",
+        "Cromwell Law Chambers Ltd যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন বিষয়ে বিশেষায়িত দিকনির্দেশনা দেয়; পাশাপাশি মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে সেবা প্রদান করে।",
+      ogTitle: "Cromwell Law Chambers Ltd",
       ogDescription:
-        "স্বচ্ছতা ও যত্নে আইনগত সহায়তা। ইমিগ্রেশন, মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব-সংক্রান্ত বিষয়ে আইনগত সহায়তা।",
+        "যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইনে বিশেষায়িত দিকনির্দেশনা, পাশাপাশি মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে সহায়তা।",
     },
     nav: {
       label: "প্রধান নেভিগেশন",
@@ -178,12 +182,12 @@ export const TRANSLATIONS = {
       banglaLabel: "বাংলা",
     },
     hero: {
-      eyebrow: "মির্জা ল’ অ্যাসোসিয়েটস",
-      heading: "স্বচ্ছতা ও যত্নে আইনগত সহায়তা",
-      body: "ইমিগ্রেশন, মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব-সংক্রান্ত বিষয়ে আইনগত সহায়তা।",
-      primaryCta: "ফোন করুন",
-      secondaryCta: "হোয়াটসঅ্যাপ",
-      emailCta: "ইমেইল করুন",
+      eyebrow: "যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন",
+      heading: "যুক্তরাজ্যে আপনার পরবর্তী পদক্ষেপে স্পষ্ট দিকনির্দেশনা",
+      body: "Cromwell Law Chambers Ltd যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন বিষয়ে বিশেষায়িত দিকনির্দেশনা দেয়; পাশাপাশি মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে সেবা প্রদান করে।",
+      primaryCta: "লন্ডন অফিসে ফোন করুন",
+      secondaryCta: "হোয়াটসঅ্যাপে যোগাযোগ",
+      emailCta: "লন্ডন অফিসে ইমেইল করুন",
       imageAlt:
         "প্রতিষ্ঠানের আনুষ্ঠানিক স্থাপত্য ও আইনি ঐতিহ্যের প্রতীক হিসেবে ধ্রুপদী স্তম্ভযুক্ত ভবন",
     },
@@ -191,7 +195,7 @@ export const TRANSLATIONS = {
       eyebrow: "পরিচিতি",
       heading: "আমাদের সম্পর্কে",
       intro:
-        "মির্জা ল’ অ্যাসোসিয়েটস ঢাকাভিত্তিক একটি আইনসেবা প্রতিষ্ঠান। ব্যক্তি ও ব্যবসায়িক প্রতিষ্ঠানের জন্য নির্ভরযোগ্য, নৈতিক ও সমন্বিত আইনি সহায়তা প্রদান করাই আমাদের অঙ্গীকার।",
+        "Cromwell Law Chambers Ltd লন্ডন ও ঢাকার কার্যালয়ের মাধ্যমে ব্যক্তি ও ব্যবসায়িক প্রতিষ্ঠানকে সহায়তা করে; আমাদের প্রধান বিশেষত্ব যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন।",
       leadership:
         "প্রতিষ্ঠানটির নেতৃত্বে রয়েছেন ব্যারিস্টার মির্জা জিল্লুর রহমান। তিনি যুক্তরাজ্যের দ্য অনারেবল সোসাইটি অব লিংকনস ইন থেকে ব্যারিস্টার-অ্যাট-ল এবং ইংল্যান্ড ও ওয়েলসের বার কাউন্সিলের সদস্য।",
       approachHeading: "আমাদের কাজের ধরন",
@@ -211,15 +215,16 @@ export const TRANSLATIONS = {
       eyebrow: "সেবার ক্ষেত্রসমূহ",
       heading: "সেবার ক্ষেত্র",
       intro:
-        "প্রতিটি আইনি বিষয়ের তথ্য ও প্রয়োজন আলাদা। প্রাসঙ্গিক প্রক্রিয়া, সম্ভাব্য বিকল্প এবং পরবর্তী পদক্ষেপ বুঝতে আমরা এসব ক্ষেত্রে আইনি দিকনির্দেশনা দিই।",
+        "যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন আমাদের প্রধান বিশেষত্ব। পাশাপাশি মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব-সংক্রান্ত বিষয়ে আমরা আইনি সেবা দিয়ে থাকি।",
+      primaryLabel: "প্রধান বিশেষত্ব",
       cta: "আপনার বিষয়ে যোগাযোগ করুন",
       imageAlt: "টেবিলের ওপর খোলা আইন বই ও কাঠের গ্যাভেল",
       items: [
         {
           id: "immigration",
-          title: "ইমিগ্রেশন আইন",
+          title: "যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন",
           description:
-            "ইমিগ্রেশন-সংক্রান্ত প্রশ্ন, নথিপত্র, আবেদন ও সংশ্লিষ্ট প্রক্রিয়া সম্পর্কে দিকনির্দেশনা—আপনার ক্ষেত্রে প্রযোজ্য নিয়ম বিবেচনায় রেখে।",
+            "যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন-সংক্রান্ত প্রশ্ন, আবেদন, সহায়ক নথিপত্র এবং সংশ্লিষ্ট প্রক্রিয়া সম্পর্কে আপনার পরিস্থিতি অনুযায়ী বিশেষায়িত দিকনির্দেশনা।",
         },
         {
           id: "human-rights",
@@ -257,13 +262,16 @@ export const TRANSLATIONS = {
       placeholderBadge: "ডেমো স্থানধারক — চেয়ারম্যানের ছবি সংযুক্ত করা হবে",
       placeholderNote:
         "ক্লায়েন্টের অনুমোদনের পর চেয়ারম্যানের অনুমোদিত আলোকচিত্র এখানে যুক্ত করা হবে।",
-      portraitAlt: "ব্যারিস্টার মির্জা জিল্লুর রহমান, চেয়ারম্যান, মির্জা ল’ অ্যাসোসিয়েটস",
+      portraitAlt: "ব্যারিস্টার মির্জা জিল্লুর রহমান, Cromwell Law Chambers Ltd-এর চেয়ারম্যান",
     },
     contact: {
       eyebrow: "যোগাযোগের তথ্য",
       heading: "যোগাযোগ ও কার্যালয়ের ঠিকানা",
       intro:
-        "ফোন, হোয়াটসঅ্যাপ বা ইমেইলের মাধ্যমে সরাসরি যোগাযোগ করুন অথবা কাকরাইল, ঢাকায় আমাদের কার্যালয়ে আসুন।",
+        "লন্ডন বা ঢাকার কার্যালয়ে ফোন, হোয়াটসঅ্যাপ অথবা ইমেইলে যোগাযোগ করুন, কিংবা যেকোনো কার্যালয়ে সরাসরি আসুন।",
+      locationsHeading: "আমাদের কার্যালয়",
+      dhakaOffice: "ঢাকা কার্যালয়",
+      londonOffice: "লন্ডন কার্যালয়",
       opensInNewTab: "নতুন ট্যাবে খুলবে",
       items: {
         phoneLabel: "ফোন",
@@ -288,7 +296,7 @@ export const TRANSLATIONS = {
       disclaimerHeading: "আইনগত বিজ্ঞপ্তি",
       disclaimer:
         "এই ওয়েবসাইটের তথ্য সাধারণ সচেতনতার জন্য; এটি ব্যক্তিগত আইনগত পরামর্শ নয়। নির্দিষ্ট বিষয়ে প্রয়োজন হলে একজন যোগ্য আইনজীবীর পরামর্শ নিন।",
-      copyright: "মির্জা ল’ অ্যাসোসিয়েটস। সর্বস্বত্ব সংরক্ষিত।",
+      copyright: "Cromwell Law Chambers Ltd। সর্বস্বত্ব সংরক্ষিত।",
     },
   },
 };

@@ -11,24 +11,26 @@ export default function Footer({ locale, t }) {
           <div className="md:col-span-5">
             <a
               href={homeHref}
-              className="inline-flex items-center gap-3 rounded-md text-white no-underline"
+              className="inline-flex items-center rounded-md text-white no-underline"
             >
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-white p-1">
+              <span className="rounded-md bg-white px-2 py-1">
                 <img
                   src={SITE_CONFIG.logo.src}
                   alt={t.logoAlt}
-                  width={44}
-                  height={44}
-                  className="h-10 w-10 object-contain"
+                  width={168}
+                  height={72}
+                  className="h-10 w-auto object-contain"
                 />
-              </span>
-              <span className="font-heading text-lg font-bold text-white">
-                {t.firmName}
               </span>
             </a>
 
             <p className="mt-4 text-sm leading-relaxed text-[#E2E6ED]">
-              {t.contact.items.addressValue}
+              <span className="font-semibold text-white">{t.contact.dhakaOffice}:</span>{" "}
+              {SITE_CONFIG.contact.offices.dhaka.address}
+            </p>
+            <p className="mt-2 text-sm leading-relaxed text-[#E2E6ED]">
+              <span className="font-semibold text-white">{t.contact.londonOffice}:</span>{" "}
+              {SITE_CONFIG.contact.offices.london.address}
             </p>
           </div>
 
@@ -84,6 +86,27 @@ export default function Footer({ locale, t }) {
                   <span>{t.contact.items.whatsappAction}</span>
                   <span aria-hidden="true">↗</span>
                   <span className="sr-only">({t.contact.opensInNewTab})</span>
+                </a>
+              </li>
+              <li className="pt-3 font-semibold text-[#B8964F]">
+                {t.contact.londonOffice}
+              </li>
+              <li>
+                <a
+                  href={SITE_CONFIG.contact.offices.london.phoneHref}
+                  dir="ltr"
+                  className="inline-flex min-h-[36px] items-center hover:text-white"
+                >
+                  {SITE_CONFIG.contact.offices.london.phoneDisplay}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={SITE_CONFIG.contact.offices.london.emailHref}
+                  className="inline-flex min-h-[36px] items-center gap-2 break-all hover:text-white"
+                >
+                  <EmailIcon className="h-4 w-4 shrink-0" />
+                  {SITE_CONFIG.contact.offices.london.email}
                 </a>
               </li>
             </ul>

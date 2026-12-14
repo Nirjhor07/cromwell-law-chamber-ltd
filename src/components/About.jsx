@@ -5,7 +5,7 @@ export default function About({ t }) {
     <section
       id={SITE_CONFIG.sectionIds.about}
       aria-labelledby="about-heading"
-      className="scroll-mt-20 border-b border-[#E2E6ED] bg-[#F5F6F8]"
+      className="scroll-mt-20 border-b border-[#E2E6ED] bg-[#F7F5F0]"
     >
       <div className="mx-auto grid max-w-6xl items-stretch gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
         <div className="motion-rise order-2 lg:order-1 lg:col-span-5">

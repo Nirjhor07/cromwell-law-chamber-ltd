@@ -13,20 +13,15 @@ export default function Header({ locale, t }) {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <a
           href={homeHref}
-          className="flex min-h-[44px] items-center gap-3 rounded-md pr-2 text-[#112442] no-underline"
+          className="flex min-h-[44px] items-center rounded-md pr-2 text-[#112442] no-underline"
         >
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-white p-0.5">
-            <img
-              src={SITE_CONFIG.logo.src}
-              alt={t.logoAlt}
-              width={44}
-              height={44}
-              className="h-10 w-10 object-contain"
-            />
-          </span>
-          <span className="font-heading text-base font-bold tracking-tight text-[#112442] sm:text-lg">
-            {t.firmName}
-          </span>
+          <img
+            src={SITE_CONFIG.logo.src}
+            alt={t.logoAlt}
+            width={168}
+            height={72}
+            className="h-10 w-auto max-w-[150px] object-contain sm:h-12 sm:max-w-[190px]"
+          />
         </a>
 
         <div className="hidden items-center gap-6 lg:flex">

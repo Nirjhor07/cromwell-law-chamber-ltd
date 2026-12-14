@@ -46,7 +46,11 @@ export default function PracticeAreas({ t }) {
           {t.practiceAreas.items.map((area, index) => (
             <article
               key={area.id}
-              className="practice-card motion-rise flex flex-col justify-between rounded-lg border border-[#E2E6ED] bg-white p-6 shadow-xs transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-md"
+              className={`practice-card motion-rise flex flex-col justify-between rounded-lg border p-6 transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-md ${
+                index === 0
+                  ? "border-[#112442] bg-[#112442] text-white shadow-md"
+                  : "border-[#E2E6ED] bg-white shadow-xs"
+              }`}
             >
               <div>
                 <div className="mb-4 flex items-center justify-between">
@@ -54,14 +58,28 @@ export default function PracticeAreas({ t }) {
                     aria-hidden="true"
                     className="inline-block h-1 w-10 rounded-full bg-[#B8964F]"
                   />
-                  <span className="text-xs font-semibold tabular-nums text-[#526075]">
-                    0{index + 1}
-                  </span>
+                  {index === 0 ? (
+                    <span className="rounded-full border border-[#E5CC91]/40 bg-white/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#E5CC91]">
+                      {t.practiceAreas.primaryLabel}
+                    </span>
+                  ) : (
+                    <span className="text-xs font-semibold tabular-nums text-[#526075]">
+                      0{index + 1}
+                    </span>
+                  )}
                 </div>
-                <h3 className="text-lg font-bold text-[#112442]">
+                <h3
+                  className={`text-lg font-bold ${
+                    index === 0 ? "text-white" : "text-[#112442]"
+                  }`}
+                >
                   {area.title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#2C3748] sm:text-base">
+                <p
+                  className={`mt-2.5 text-sm leading-relaxed sm:text-base ${
+                    index === 0 ? "text-white/80" : "text-[#2C3748]"
+                  }`}
+                >
                   {area.description}
                 </p>
               </div>
