@@ -8,7 +8,7 @@ export default function Footer({ locale, t }) {
     <footer className="mt-auto border-t-4 border-[#B8964F] bg-[#112442] text-white">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-12">
-          <div className="md:col-span-5">
+          <div className="md:col-span-4">
             <a
               href={homeHref}
               className="inline-flex items-center rounded-md text-white no-underline"
@@ -34,7 +34,7 @@ export default function Footer({ locale, t }) {
             </p>
           </div>
 
-          <div className="md:col-span-3">
+          <div className="md:col-span-2">
             <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B8964F]">
               {t.footer.navigationHeading}
             </h2>
@@ -52,7 +52,44 @@ export default function Footer({ locale, t }) {
             </ul>
           </div>
 
-          <div className="md:col-span-4">
+          <div className="md:col-span-3">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B8964F]">
+              {t.footer.usefulLinksHeading}
+            </h2>
+            <ul className="mt-3 space-y-3 text-sm">
+              {SITE_CONFIG.usefulLinks.map((link) => {
+                const info = t.footer.usefulLinks[link.id];
+                return (
+                  <li key={link.id}>
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group block rounded-md border border-white/10 bg-white/5 px-3 py-2 transition-colors hover:border-[#B8964F]/60 hover:bg-white/10"
+                    >
+                      <span className="flex items-center justify-between font-semibold text-white">
+                        <span>{link.displayUrl}</span>
+                        <span
+                          aria-hidden="true"
+                          className="text-xs text-[#E5CC91] transition-transform duration-200 group-hover:translate-x-0.5"
+                        >
+                          ↗
+                        </span>
+                      </span>
+                      {info && (
+                        <span className="mt-0.5 block text-xs text-[#C7D0DE]">
+                          {info.label}
+                        </span>
+                      )}
+                      <span className="sr-only">({t.contact.opensInNewTab})</span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+
+          <div className="md:col-span-3">
             <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-[#B8964F]">
               {t.footer.contactHeading}
             </h2>

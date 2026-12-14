@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@theme {
+  --animate-marquee: marquee 34s linear infinite;
+  --animate-float-slow: float-slow 6s ease-in-out infinite;
+  --animate-scales-sway: scales-sway 5s ease-in-out infinite;
+  --animate-shimmer-gold: shimmer-line 3.5s ease-in-out infinite;
+}
+
 :root {
   --bg-white: #ffffff;
   --bg-soft: #f7f5f0;
@@ -135,5 +142,47 @@ details > summary::-webkit-details-marker {
       opacity: 1;
       transform: translateY(0);
     }
+  }
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes float-slow {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes scales-sway {
+    0%,
+    100% {
+      transform: rotate(-3deg);
+    }
+    50% {
+      transform: rotate(3deg);
+    }
+  }
+
+  @keyframes shimmer-line {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(220%);
+    }
+  }
+
+  .marquee-track:hover {
+    animation-play-state: paused;
   }
 }

@@ -10,7 +10,7 @@ export default function Chairman({ t }) {
       className="scroll-mt-20 border-b border-[#E2E6ED] bg-[#F7F5F0]"
     >
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-        <div className="motion-rise grid items-center gap-10 rounded-xl border border-[#E2E6ED] bg-white p-6 shadow-xs sm:p-10 lg:grid-cols-12 lg:gap-12">
+        <div className="motion-rise grid items-center gap-10 rounded-2xl border border-[#E2E6ED] bg-white p-6 shadow-md shadow-[#112442]/5 sm:p-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             {portraitSrc ? (
               <div className="overflow-hidden rounded-lg border border-[#E2E6ED] bg-[#F7F5F0]">

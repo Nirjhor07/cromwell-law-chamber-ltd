@@ -46,12 +46,22 @@ export default function PracticeAreas({ t }) {
           {t.practiceAreas.items.map((area, index) => (
             <article
               key={area.id}
-              className={`practice-card motion-rise flex flex-col justify-between rounded-lg border p-6 transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-md ${
+              className={`practice-card motion-rise relative flex flex-col justify-between overflow-hidden rounded-xl border p-6 transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1.5 hover:shadow-lg ${
                 index === 0
                   ? "border-[#112442] bg-[#112442] text-white shadow-md"
-                  : "border-[#E2E6ED] bg-white shadow-xs"
+                  : index === 1
+                    ? "border-[#B8964F] bg-[#F7F5F0] shadow-sm"
+                    : "border-[#E2E6ED] bg-white shadow-xs hover:border-[#B8964F]/60"
               }`}
             >
+              {index === 0 && (
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 top-0 h-1 overflow-hidden bg-white/10"
+                >
+                  <div className="h-full w-1/2 bg-gradient-to-r from-transparent via-[#E5CC91] to-transparent animate-shimmer-gold" />
+                </div>
+              )}
               <div>
                 <div className="mb-4 flex items-center justify-between">
                   <span

@@ -190,6 +190,51 @@ export default function Contact({ t }) {
             </article>
           </div>
         </div>
+
+        <div className="mt-14 border-t border-[#E2E6ED] pt-12">
+          <h3 className="font-heading text-xl font-bold text-[#112442] sm:text-2xl">
+            {t.footer.usefulLinksHeading}
+          </h3>
+          <div className="mt-5 grid gap-4 sm:grid-cols-3">
+            {SITE_CONFIG.usefulLinks.map((link) => {
+              const info = t.footer.usefulLinks[link.id];
+              return (
+                <a
+                  key={link.id}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex flex-col justify-between rounded-xl border border-[#E2E6ED] bg-[#F7F5F0]/70 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#B8964F] hover:bg-white hover:shadow-md"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-sm font-bold text-[#112442] group-hover:text-[#7A5D22]">
+                        {link.displayUrl}
+                      </span>
+                      <span
+                        aria-hidden="true"
+                        className="text-sm font-semibold text-[#7A5D22] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      >
+                        ↗
+                      </span>
+                    </div>
+                    {info && (
+                      <>
+                        <p className="mt-2 text-sm font-semibold text-[#2C3748]">
+                          {info.label}
+                        </p>
+                        <p className="mt-1 text-xs text-[#526075]">
+                          {info.description}
+                        </p>
+                      </>
+                    )}
+                  </div>
+                  <span className="sr-only">({c.opensInNewTab})</span>
+                </a>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </section>
   );

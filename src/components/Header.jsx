@@ -6,7 +6,7 @@ export default function Header({ locale, t }) {
   const homeHref = locale === "bn" ? SITE_CONFIG.routes.bn : SITE_CONFIG.routes.en;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E2E6ED] bg-white/95 backdrop-blur-xs">
+    <header className="sticky top-0 z-40 border-b border-[#E2E6ED]/80 bg-white/90 shadow-xs backdrop-blur-md">
       <a href="#main-content" className="skip-link">
         {t.skipToContent}
       </a>

@@ -14,9 +14,9 @@ export const SITE_CONFIG = {
   },
   images: {
     hero: {
-      src: "/images/courthouse-columns.jpg",
-      width: 1920,
-      height: 1152,
+      src: "/images/london-chambers-hero.jpg",
+      width: 1408,
+      height: 1056,
     },
     about: {
       src: "/images/law-library.jpg",
@@ -35,7 +35,7 @@ export const SITE_CONFIG = {
     },
     // Replace with "/images/chairman.jpg" once the client supplies an approved portrait.
     chairmanPortrait: "/chairman.jpeg"
-    
+
   },
   contact: {
     phoneDisplay: "+880 1886335544",
@@ -65,10 +65,30 @@ export const SITE_CONFIG = {
   },
   sectionIds: {
     about: "about",
+    visaRefusal: "visa-refusal",
+    companyFormation: "uk-company-formation",
     practiceAreas: "practice-areas",
     chairman: "chairman",
+    faq: "faq",
     contact: "contact",
   },
+  usefulLinks: [
+    {
+      id: "bbfcl",
+      displayUrl: "www.bbfcl.org",
+      href: "https://www.bbfcl.org",
+    },
+    {
+      id: "mirzalaw",
+      displayUrl: "mirzalaw.bbfcl.org",
+      href: "https://mirzalaw.bbfcl.org",
+    },
+    {
+      id: "publicinterest",
+      displayUrl: "publicinterest.bbfcl.org",
+      href: "https://publicinterest.bbfcl.org",
+    },
+  ],
   routes: {
     root: "/",
     en: "/en/",

@@ -7,17 +7,22 @@ export default function About({ t }) {
       aria-labelledby="about-heading"
       className="scroll-mt-20 border-b border-[#E2E6ED] bg-[#F7F5F0]"
     >
-      <div className="mx-auto grid max-w-6xl items-stretch gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
-        <div className="motion-rise order-2 lg:order-1 lg:col-span-5">
-          <div className="h-full overflow-hidden rounded-lg border border-[#E2E6ED] bg-white shadow-xs">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12 lg:gap-12 lg:px-8">
+        <div className="motion-rise relative order-2 lg:order-1 lg:col-span-5">
+          <div className="overflow-hidden rounded-2xl border border-[#E2E6ED] bg-white shadow-lg shadow-[#112442]/10">
             <img
               src={SITE_CONFIG.images.about.src}
               alt={t.about.imageAlt}
               width={SITE_CONFIG.images.about.width}
               height={SITE_CONFIG.images.about.height}
               loading="lazy"
-              className="aspect-[4/3] w-full object-cover lg:aspect-auto lg:h-full"
+              className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-[1.03] lg:aspect-[4/5]"
             />
+          </div>
+          <div className="mt-4 rounded-xl border border-[#B8964F]/40 bg-white px-5 py-4 shadow-md sm:mx-4 lg:-mt-10 lg:relative lg:z-10">
+            <p className="font-heading text-base font-bold text-[#112442]">
+              {t.about.tagline}
+            </p>
           </div>
         </div>
 
