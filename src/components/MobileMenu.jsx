@@ -31,7 +31,7 @@ export default function MobileMenu({ locale, nav }) {
     <details ref={detailsRef} className="relative lg:hidden">
       <summary
         aria-label={nav.menuOpenLabel}
-        className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-md border border-[#E2E6ED] bg-white text-[#112442] hover:bg-[#F5F6F8]"
+        className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-md border border-[#E5E0D8] bg-white text-[#141414] hover:bg-[#FAF8F5]"
       >
         <svg
           aria-hidden="true"
@@ -81,7 +81,7 @@ export default function MobileMenu({ locale, nav }) {
           <a
             href="#contact"
             onClick={closeMenu}
-            className="mt-2 flex min-h-[44px] items-center justify-center rounded-md bg-[#112442] px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#1A3560]"
+            className="mt-2 flex min-h-[44px] items-center justify-center rounded-md bg-[#8B6B43] px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#745732]"
           >
             {nav.cta}
           </a>

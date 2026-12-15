@@ -7,25 +7,25 @@ export default function FaqSection({ t }) {
     <section
       id={SITE_CONFIG.sectionIds.faq}
       aria-labelledby="faq-heading"
-      className="scroll-mt-20 border-b border-[#E2E6ED] bg-white"
+      className="scroll-mt-20 border-b border-[#E5E0D8] bg-white"
     >
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="motion-rise lg:col-span-4">
-            <p className="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#7A5D22]">
+            <p className="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#8B6B43]">
               <span
                 aria-hidden="true"
-                className="inline-block h-0.5 w-6 bg-[#B8964F]"
+                className="inline-block h-0.5 w-6 bg-[#8B6B43]"
               />
               {faq.eyebrow}
             </p>
             <h2
               id="faq-heading"
-              className="mt-3 text-2xl font-bold tracking-tight text-[#112442] sm:text-3xl"
+              className="mt-3 text-2xl font-bold tracking-tight text-[#141414] sm:text-3xl"
             >
               {faq.heading}
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-[#2C3748]">
+            <p className="mt-3 text-base leading-relaxed text-[#333333]">
               {faq.intro}
             </p>
           </div>
@@ -34,13 +34,13 @@ export default function FaqSection({ t }) {
             {faq.items.map((item) => (
               <details
                 key={item.question}
-                className="group rounded-xl border border-[#E2E6ED] bg-[#F7F5F0]/60 transition-colors open:border-[#B8964F] open:bg-white open:shadow-sm"
+                className="group rounded-xl border border-[#E5E0D8] bg-[#FAF8F5]/70 transition-colors open:border-[#8B6B43] open:bg-white open:shadow-sm"
               >
-                <summary className="flex cursor-pointer items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-[#112442] select-none">
+                <summary className="flex cursor-pointer items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-[#141414] select-none">
                   <span className="text-base sm:text-lg">{item.question}</span>
                   <span
                     aria-hidden="true"
-                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#E2E6ED] bg-white text-[#112442] transition-transform duration-300 group-open:rotate-180 group-open:border-[#B8964F] group-open:bg-[#112442] group-open:text-white"
+                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#E5E0D8] bg-white text-[#141414] transition-transform duration-300 group-open:rotate-180 group-open:border-[#8B6B43] group-open:bg-[#141414] group-open:text-white"
                   >
                     <svg
                       viewBox="0 0 24 24"
@@ -53,7 +53,7 @@ export default function FaqSection({ t }) {
                     </svg>
                   </span>
                 </summary>
-                <div className="border-t border-[#E2E6ED]/70 px-6 pb-5 pt-4 text-sm leading-relaxed text-[#2C3748] sm:text-base">
+                <div className="border-t border-[#E5E0D8]/80 px-6 pb-5 pt-4 text-sm leading-relaxed text-[#333333] sm:text-base">
                   {item.answer}
                 </div>
               </details>

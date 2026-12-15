@@ -9,16 +9,16 @@ export default function CompanyFormation({ t }) {
     <section
       id={SITE_CONFIG.sectionIds.companyFormation}
       aria-labelledby="company-formation-heading"
-      className="relative scroll-mt-20 overflow-hidden border-b border-[#1E3A66] bg-[#112442] text-white"
+      className="relative scroll-mt-20 overflow-hidden border-b border-white/10 bg-[#0D0D0D] text-white"
     >
       {/* Subtle animated ambient background accents */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-24 top-0 h-80 w-80 rounded-full bg-[#B8964F]/10 blur-3xl animate-pulse"
+        className="pointer-events-none absolute -left-24 top-0 h-80 w-80 rounded-full bg-[#8B6B43]/15 blur-3xl animate-pulse"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 right-0 h-96 w-96 rounded-full bg-[#1E3A66]/50 blur-3xl"
+        className="pointer-events-none absolute bottom-0 right-0 h-96 w-96 rounded-full bg-[#8B6B43]/10 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
@@ -130,7 +130,7 @@ export default function CompanyFormation({ t }) {
             {cf.steps.map((s) => (
               <div
                 key={s.step}
-                className="relative rounded-xl border border-white/10 bg-[#0D1B33]/80 p-5 transition-colors hover:border-[#B8964F]/50"
+                className="relative rounded-xl border border-white/10 bg-[#161616] p-5 transition-colors hover:border-[#8B6B43]/70"
               >
                 <span className="inline-block font-heading text-2xl font-bold text-[#E5CC91]">
                   {s.step}

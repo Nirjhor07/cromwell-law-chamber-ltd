@@ -33,6 +33,11 @@ export const SITE_CONFIG = {
       width: 1920,
       height: 1280,
     },
+    ladyJustice: {
+      src: "/images/lady-justice.jpg",
+      width: 960,
+      height: 1280,
+    },
     // Replace with "/images/chairman.jpg" once the client supplies an approved portrait.
     chairmanPortrait: "/chairman.jpeg"
 
@@ -50,6 +55,11 @@ export const SITE_CONFIG = {
     offices: {
       dhaka: {
         address: "Green City Regency, Level 11; 26–27 Kakrail, Dhaka-1000.",
+        phoneDisplay: "+880 1886335544",
+        phoneHref: "tel:+8801886335544",
+        whatsappHref: "https://wa.me/8801886335544",
+        email: "admin@bbfcl.org",
+        emailHref: "mailto:admin@bbfcl.org",
       },
       london: {
         address: "100 Mile End Road, London E1 4UN, United Kingdom",

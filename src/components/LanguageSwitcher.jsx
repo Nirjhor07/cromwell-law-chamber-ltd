@@ -38,8 +38,8 @@ export default function LanguageSwitcher({ locale, labels }) {
         lang="en"
         className={`inline-flex min-h-[36px] min-w-[44px] items-center justify-center rounded px-3 py-1 font-medium transition-colors ${
           isEn
-            ? "bg-[#112442] text-white shadow-xs"
-            : "text-[#112442] hover:bg-white"
+            ? "bg-[#8B6B43] text-white shadow-xs"
+            : "text-[#141414] hover:bg-white"
         }`}
       >
         {labels.englishLabel}
@@ -51,8 +51,8 @@ export default function LanguageSwitcher({ locale, labels }) {
         lang="bn"
         className={`inline-flex min-h-[36px] min-w-[44px] items-center justify-center rounded px-3 py-1 font-medium transition-colors ${
           !isEn
-            ? "bg-[#112442] text-white shadow-xs"
-            : "text-[#112442] hover:bg-white"
+            ? "bg-[#8B6B43] text-white shadow-xs"
+            : "text-[#141414] hover:bg-white"
         }`}
       >
         {labels.banglaLabel}

@@ -5,7 +5,7 @@ export default function Footer({ locale, t }) {
   const homeHref = locale === "bn" ? SITE_CONFIG.routes.bn : SITE_CONFIG.routes.en;
 
   return (
-    <footer className="mt-auto border-t-4 border-[#B8964F] bg-[#112442] text-white">
+    <footer className="mt-auto border-t-4 border-[#8B6B43] bg-[#0D0D0D] text-white">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-4">

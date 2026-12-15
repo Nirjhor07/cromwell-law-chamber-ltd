@@ -5,19 +5,23 @@
   --animate-float-slow: float-slow 6s ease-in-out infinite;
   --animate-scales-sway: scales-sway 5s ease-in-out infinite;
   --animate-shimmer-gold: shimmer-line 3.5s ease-in-out infinite;
+  --animate-spin-slow: spin 22s linear infinite;
 }
 
 :root {
   --bg-white: #ffffff;
-  --bg-soft: #f7f5f0;
-  --navy: #112442;
-  --navy-hover: #1a3560;
-  --gold: #b8964f;
-  --gold-accessible: #7a5d22;
-  --text-primary: #112442;
-  --text-body: #2c3748;
-  --text-muted: #526075;
-  --border-subtle: #e2e6ed;
+  --bg-soft: #faf8f5;
+  --bg-obsidian: #0d0d0d;
+  --bg-charcoal: #161616;
+  --navy: #0d0d0d;
+  --navy-hover: #222222;
+  --gold: #8b6b43;
+  --gold-light: #c5a47e;
+  --gold-accessible: #745732;
+  --text-primary: #141414;
+  --text-body: #333333;
+  --text-muted: #666666;
+  --border-subtle: #e5e0d8;
 }
 
 @media (prefers-reduced-motion: no-preference) {

@@ -26,25 +26,25 @@ export default function LegalTicker({ t }) {
   return (
     <div
       aria-label="Legal services highlight ticker"
-      className="relative overflow-hidden border-y border-[#B8964F]/30 bg-[#112442] py-3.5 text-white"
+      className="relative overflow-hidden border-y border-[#8B6B43]/35 bg-[#141414] py-3.5 text-white"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-[#112442] to-transparent"
+        className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-[#141414] to-transparent"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-[#112442] to-transparent"
+        className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-[#141414] to-transparent"
       />
 
       <div className="marquee-track flex w-max animate-marquee items-center gap-8 whitespace-nowrap">
         {doubled.map((label, idx) => (
           <div key={`${label}-${idx}`} className="inline-flex items-center gap-3">
-            <ScalesIcon className="h-4 w-4 shrink-0 text-[#E5CC91] animate-scales-sway" />
-            <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#F7F5F0] sm:text-sm">
+            <ScalesIcon className="h-4 w-4 shrink-0 text-[#C5A47E] animate-scales-sway" />
+            <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#FAF8F5] sm:text-sm">
               {label}
             </span>
-            <span aria-hidden="true" className="ml-4 h-1 w-1 rounded-full bg-[#B8964F]" />
+            <span aria-hidden="true" className="ml-4 h-1 w-1 rounded-full bg-[#8B6B43]" />
           </div>
         ))}
       </div>

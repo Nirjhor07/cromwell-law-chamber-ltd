@@ -36,16 +36,36 @@ export const TRANSLATIONS = {
       banglaLabel: "বাংলা",
     },
     hero: {
-      eyebrow: "UK Visa, Immigration & Corporate Law",
+      eyebrow: "Barrister-Led UK & Bangladesh Chambers",
       sisterConcernBadge:
         "Cromwell Law Chambers Ltd is a sister concern of British Bangladesh Friendship Club : BBFCL Incorporation C-213193/2026",
-      heading: "Clarity for your next step in the UK",
-      body: "Cromwell Law Chambers Ltd provides focused guidance on UK visa and immigration matters and UK Ltd company formation, alongside a wider practice in human rights, civil, criminal and revenue law.",
+      headingPart1: "Strategic",
+      headingHighlight: "Legal Solutions",
+      headingPart2: "for UK Immigration, Refusals & Business",
+      heading: "Strategic Legal Solutions for UK Immigration, Visa Refusals & Corporate Formation",
+      body: "Led by Barrister Mirza Zillur Rahman, Cromwell Law Chambers Ltd delivers focused, result-driven guidance on UK visa and immigration matters, complex visa refusal cases, UK Ltd company formation, human rights, civil, criminal, and revenue law.",
       primaryCta: "Call our London office",
       secondaryCta: "WhatsApp our team",
       emailCta: "Email our London office",
       statHighlight: "London & Dhaka Chambers",
-      statSub: "UK Immigration • UK Ltd Formation • Legal Advocacy",
+      statSub: "UK Immigration • Visa Refusals • UK Ltd Formation",
+      quickPillars: [
+        {
+          label: "Featured Service",
+          title: "Visa Refusal Cases",
+          href: "#visa-refusal",
+        },
+        {
+          label: "Corporate Setup",
+          title: "UK Ltd Company Formation",
+          href: "#uk-company-formation",
+        },
+        {
+          label: "Primary Practice",
+          title: "UK Visa & Immigration",
+          href: "#practice-areas",
+        },
+      ],
       imageAlt:
         "Modern glass and stone architectural building in London's legal and financial district at golden hour",
     },
@@ -88,24 +108,98 @@ export const TRANSLATIONS = {
       ],
     },
     about: {
-      eyebrow: "Overview",
-      heading: "About the firm",
+      eyebrow: "Led by Barristers",
+      heading: "Strategic Legal Thinking Focused On Results",
+      quote:
+        "\"Every client deserves more than legal advice. They deserve a clear strategy, a strong voice, and someone who will stand firmly in their corner.\"",
       intro:
-        "Cromwell Law Chambers Ltd supports individuals and businesses through its offices in London and Dhaka, with a primary focus on UK visa and immigration law.",
+        "Cromwell Law Chambers Ltd supports individuals and businesses through its offices in London and Dhaka, with a primary focus on UK visa and immigration law, visa refusal representation, and UK company formation.",
       leadership:
         "The firm is led by Barrister Mirza Zillur Rahman, a Barrister-at-Law from The Honourable Society of Lincoln’s Inn, UK, and a Member of the Bar Council of England & Wales.",
-      approachHeading: "Our approach",
+      pillars: [
+        {
+          title: "Our Vision",
+          description:
+            "To pursue justice and corporate clarity at an international standard across the UK and Bangladesh, known for strategic immigration advocacy, UK company formation, and principled representation.",
+        },
+        {
+          title: "Our Mission",
+          description:
+            "To deliver strategic, precise, and transparent legal solutions that protect our clients' rights, overcome complex visa refusals, and support cross-border business growth.",
+        },
+        {
+          title: "Our Approach",
+          description:
+            "We focus on precision, strategy, and personal care — ensuring every legal and corporate solution aligns with our clients' personal and business objectives.",
+        },
+      ],
+      approachHeading: "Why Clients Choose Our Chambers",
       approachPoints: [
-        "Professional and ethical legal assistance",
-        "Clear explanations of relevant options and processes",
-        "Personalised guidance shaped around each matter",
-        "Support across immigration, human rights, civil, criminal, tax and revenue law",
+        "Professional, ethical, and barrister-led legal assistance",
+        "Clear explanations of relevant options, refusal grounds, and processes",
+        "Personalised guidance shaped around each immigration or corporate matter",
+        "Support across immigration, visa refusals, UK company formation, human rights, civil, criminal, and revenue law",
       ],
       closing:
         "Our mission is to protect our clients’ rights and help them pursue effective legal solutions through professionalism, transparency and personalised support.",
       tagline: "Your Rights, Our Commitment.",
       cta: "Discuss a matter",
       imageAlt: "Row of bound legal reference books on a law library shelf",
+    },
+    whoWeAre: {
+      eyebrow: "Who We Are",
+      watermark: "ABOUT CROMWELL",
+      darkHeadingPart1: "About",
+      darkHeadingHighlight: "Cromwell Law",
+      darkHeadingPart2: "Chambers Ltd",
+      darkBody:
+        "Cromwell Law Chambers Ltd is a barrister-led legal practice dedicated to delivering strategic, high-impact guidance across UK immigration, visa refusal cases, UK Ltd company formation, human rights, civil, criminal, and revenue law.",
+      mainHeading: "Serving Clients in Complex & High-Stakes UK Legal Matters",
+      feature1Title: "Experienced Legal Consultants",
+      feature2Title: "UK & Bangladesh Presence",
+      body1:
+        "We advise individuals, entrepreneurs, and families navigating complex UK immigration rules, visa refusals, and corporate incorporation. From strategic refusal challenges to UK Registered Office setup, we deliver precise solutions built around each client's goals.",
+      body2:
+        "Working closely with every client from our London and Dhaka offices, our barrister-led structure brings clarity, discretion, and strong legal judgment to every stage of your matter.",
+      ringText: "OUR APPROACH TO DELIVERING STRATEGIC LEGAL EXCELLENCE • ",
+      imageAlt: "Classical bronze statue of Lady Justice holding balanced scales",
+    },
+    experienceStats: {
+      eyebrow: "Proven Chambers Structure",
+      heading: "Delivering Strategic Legal Excellence Across Two Jurisdictions",
+      intro:
+        "Connecting UK legal standards with accessible, client-first support from both our London and Dhaka offices.",
+      stats: [
+        {
+          value: "02",
+          label: "International Offices",
+          detail: "London (E1 4UN) & Dhaka (Kakrail)",
+        },
+        {
+          value: "06+",
+          label: "Core Practice Areas",
+          detail: "Immigration, Refusals, Corporate & Litigation",
+        },
+        {
+          value: "UK Ltd",
+          label: "Company Formation",
+          detail: "Companies House Filing & Registered Office",
+        },
+        {
+          value: "Direct",
+          label: "WhatsApp & Email Desk",
+          detail: "Fast, guided client consultation",
+        },
+      ],
+      industriesHeading: "Who We Serve",
+      industries: [
+        "UK Visa & Settlement Applicants",
+        "Visa Refusal & Appeal Clients",
+        "International Founders & Entrepreneurs",
+        "UK & Bangladesh Businesses",
+        "Families & Individuals",
+        "Corporate & Tax Compliance Clients",
+      ],
     },
     companyFormation: {
       eyebrow: "Corporate & Business Formation",
@@ -255,7 +349,10 @@ export const TRANSLATIONS = {
       ],
     },
     contact: {
-      eyebrow: "Get in Touch",
+      eyebrow: "Let's Connect",
+      bannerHeading: "Need Expert UK Legal or Corporate Support?",
+      bannerBody:
+        "Whether you are facing a visa refusal, planning a UK visa application, or launching a UK Ltd company, knock us on WhatsApp or email our chambers for a focused consultation.",
       heading: "Contact & Office Locations",
       intro:
         "Contact our London or Dhaka office by phone, WhatsApp or email, or visit us at either location.",
@@ -337,16 +434,36 @@ export const TRANSLATIONS = {
       banglaLabel: "বাংলা",
     },
     hero: {
-      eyebrow: "যুক্তরাজ্যের ভিসা, ইমিগ্রেশন ও কর্পোরেট আইন",
+      eyebrow: "ব্যারিস্টার-নেতৃত্বাধীন ইউকে ও বাংলাদেশ চেম্বার্স",
       sisterConcernBadge:
         "Cromwell Law Chambers Ltd ব্রিটিশ বাংলাদেশ ফ্রেন্ডশিপ ক্লাব (BBFCL ইনকর্পোরেশন C-213193/2026)-এর একটি সিস্টার কনসার্ন",
-      heading: "যুক্তরাজ্যে আপনার পরবর্তী পদক্ষেপে স্পষ্ট দিকনির্দেশনা",
-      body: "Cromwell Law Chambers Ltd যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন এবং যুক্তরাজ্যে কোম্পানি গঠন (UK Ltd Company Formation) বিষয়ে বিশেষায়িত দিকনির্দেশনা দেয়; পাশাপাশি মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে সেবা প্রদান করে।",
+      headingPart1: "ইউকে ইমিগ্রেশন, ভিসা রিফিউজাল ও",
+      headingHighlight: "কর্পোরেট গঠনে",
+      headingPart2: "কৌশলগত আইনি সমাধান",
+      heading: "ইউকে ইমিগ্রেশন, ভিসা রিফিউজাল ও কোম্পানি গঠনে কৌশলগত আইনি সমাধান",
+      body: "ব্যারিস্টার মির্জা জিল্লুর রহমানের নেতৃত্বে Cromwell Law Chambers Ltd যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন, জটিল ভিসা রিফিউজাল কেস, ইউকে লিমিটেড কোম্পানি গঠন, মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে সুনির্দিষ্ট দিকনির্দেশনা প্রদান করে।",
       primaryCta: "লন্ডন অফিসে ফোন করুন",
       secondaryCta: "হোয়াটসঅ্যাপে যোগাযোগ",
       emailCta: "লন্ডন অফিসে ইমেইল করুন",
       statHighlight: "লন্ডন ও ঢাকা চেম্বার্স",
-      statSub: "ইউকে ইমিগ্রেশন • ইউকে কোম্পানি গঠন • আইনি পরামর্শ",
+      statSub: "ইউকে ইমিগ্রেশন • ভিসা রিফিউজাল • ইউকে কোম্পানি গঠন",
+      quickPillars: [
+        {
+          label: "বিশেষ সেবা",
+          title: "ভিসা রিফিউজাল কেস",
+          href: "#visa-refusal",
+        },
+        {
+          label: "কর্পোরেট সেটআপ",
+          title: "ইউকে লিমিটেড কোম্পানি গঠন",
+          href: "#uk-company-formation",
+        },
+        {
+          label: "প্রধান বিশেষত্ব",
+          title: "যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন",
+          href: "#practice-areas",
+        },
+      ],
       imageAlt:
         "লন্ডনের আইনি ও ব্যবসায়িক এলাকায় আধুনিক কাঁচ ও পাথরের স্থাপত্যশৈলীর ভবন",
     },
@@ -389,24 +506,98 @@ export const TRANSLATIONS = {
       ],
     },
     about: {
-      eyebrow: "পরিচিতি",
-      heading: "আমাদের সম্পর্কে",
+      eyebrow: "ব্যারিস্টার-নেতৃত্বাধীন চেম্বার্স",
+      heading: "ফলাফল-কেন্দ্রিক কৌশলগত আইনি চিন্তাভাবনা",
+      quote:
+        "\"প্রতিটি ক্লায়েন্ট কেবল সাধারণ পরামর্শের চেয়েও বেশি কিছু প্রাপ্য—তাঁদের প্রয়োজন একটি সুস্পষ্ট কৌশল, দৃঢ় কণ্ঠস্বর এবং এমন একজন আইনজীবী যিনি দৃঢ়ভাবে পাশে দাঁড়াবেন।\"",
       intro:
-        "Cromwell Law Chambers Ltd লন্ডন ও ঢাকার কার্যালয়ের মাধ্যমে ব্যক্তি ও ব্যবসায়িক প্রতিষ্ঠানকে সহায়তা করে; আমাদের প্রধান বিশেষত্ব যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন।",
+        "Cromwell Law Chambers Ltd লন্ডন ও ঢাকার কার্যালয়ের মাধ্যমে ব্যক্তি ও ব্যবসায়িক প্রতিষ্ঠানকে সহায়তা করে; আমাদের প্রধান বিশেষত্ব যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন আইন, ভিসা রিফিউজাল সমাধান এবং ইউকে কোম্পানি গঠন।",
       leadership:
         "প্রতিষ্ঠানটির নেতৃত্বে রয়েছেন ব্যারিস্টার মির্জা জিল্লুর রহমান। তিনি যুক্তরাজ্যের দ্য অনারেবল সোসাইটি অব লিংকনস ইন থেকে ব্যারিস্টার-অ্যাট-ল এবং ইংল্যান্ড ও ওয়েলসের বার কাউন্সিলের সদস্য।",
-      approachHeading: "আমাদের কাজের ধরন",
+      pillars: [
+        {
+          title: "আমাদের ভিশন",
+          description:
+            "যুক্তরাজ্য ও বাংলাদেশে আন্তর্জাতিক মানের ন্যায়বিচার ও কর্পোরেট স্পষ্টতা নিশ্চিত করা—কৌশলগত ইমিগ্রেশন অ্যাডভোকেসি ও ইউকে কোম্পানি গঠনে বিশ্বস্ত নেতৃত্ব।",
+        },
+        {
+          title: "আমাদের মিশন",
+          description:
+            "সুনির্দিষ্ট, স্বচ্ছ ও ফলাফল-ভিত্তিক আইনি সমাধান প্রদান করা যা ক্লায়েন্টদের অধিকার রক্ষা করে, জটিল ভিসা রিফিউজাল সমাধানে সহায়তা করে এবং ব্যবসায়িক প্রবৃদ্ধি বাড়ায়।",
+        },
+        {
+          title: "আমাদের দৃষ্টিভঙ্গি",
+          description:
+            "আমরা নিখুঁত বিশ্লেষণ, কৌশল এবং ব্যক্তিগত যত্নের ওপর গুরুত্ব দিই—যাতে প্রতিটি আইনি ও কর্পোরেট সমাধান ক্লায়েন্টের লক্ষ্যের সাথে সামঞ্জস্যপূর্ণ হয়।",
+        },
+      ],
+      approachHeading: "কেন ক্লায়েন্টরা আমাদের বেছে নেন",
       approachPoints: [
-        "পেশাদার ও নৈতিক আইনি সহায়তা",
-        "প্রাসঙ্গিক বিকল্প ও আইনি প্রক্রিয়া সহজভাবে ব্যাখ্যা",
-        "প্রতিটি বিষয়ের প্রেক্ষাপট অনুযায়ী ব্যক্তিগত পরামর্শ",
-        "ইমিগ্রেশন, মানবাধিকার, দেওয়ানি, ফৌজদারি, কর ও রাজস্ব আইনে সহায়তা",
+        "পেশাদার, নৈতিক ও ব্যারিস্টার-নেতৃত্বাধীন আইনি সহায়তা",
+        "প্রাসঙ্গিক বিকল্প, রিফিউজালের কারণ ও আইনি প্রক্রিয়া সহজভাবে ব্যাখ্যা",
+        "প্রতিটি ইমিগ্রেশন বা কর্পোরেট বিষয়ের প্রেক্ষাপট অনুযায়ী ব্যক্তিগত পরামর্শ",
+        "ইমিগ্রেশন, ভিসা রিফিউজাল, ইউকে কোম্পানি গঠন, মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে সহায়তা",
       ],
       closing:
         "পেশাদারিত্ব, স্বচ্ছতা ও ব্যক্তিগত সহযোগিতার মাধ্যমে গ্রাহকদের অধিকার সুরক্ষা এবং কার্যকর আইনি সমাধানের পথে সহায়তা করাই আমাদের লক্ষ্য।",
       tagline: "আপনার অধিকার আমাদের অগ্রাধিকার, আপনার আস্থা আমাদের অঙ্গীকার।",
       cta: "আপনার বিষয়ে আলোচনা করুন",
       imageAlt: "আইন গ্রন্থাগারের তাকে সাজানো আইন বিষয়ক রেফারেন্স বই",
+    },
+    whoWeAre: {
+      eyebrow: "আমরা কারা",
+      watermark: "ABOUT CROMWELL",
+      darkHeadingPart1: "পরিচিতি:",
+      darkHeadingHighlight: "Cromwell Law",
+      darkHeadingPart2: "Chambers Ltd",
+      darkBody:
+        "Cromwell Law Chambers Ltd একটি ব্যারিস্টার-নেতৃত্বাধীন আইনি প্রতিষ্ঠান, যা যুক্তরাজ্যের ভিসা ও ইমিগ্রেশন, ভিসা রিফিউজাল সমাধান, ইউকে লিমিটেড কোম্পানি গঠন এবং মানবাধিকার, দেওয়ানি, ফৌজদারি ও রাজস্ব আইনে কৌশলগত সেবা প্রদান করে।",
+      mainHeading: "জটিল ও গুরুত্বপূর্ণ ইউকে আইনি বিষয়ে ক্লায়েন্টদের পাশে",
+      feature1Title: "অভিজ্ঞ আইনি পরামর্শক",
+      feature2Title: "লন্ডন ও ঢাকা কার্যালয়",
+      body1:
+        "আমরা ব্যক্তি, উদ্যোক্তা ও পরিবারকে যুক্তরাজ্যের জটিল ইমিগ্রেশন নিয়ম, ভিসা রিফিউজাল এবং কোম্পানি গঠনে সঠিক দিকনির্দেশনা প্রদান করি। রিফিউজাল চ্যালেঞ্জ থেকে শুরু করে ইউকে রেজিস্টার্ড অফিস সেটআপ—প্রতিটি ক্ষেত্রে আমরা সুনির্দিষ্ট সমাধান দিই।",
+      body2:
+        "লন্ডন ও ঢাকা—উভয় কার্যালয় থেকে আমাদের ব্যারিস্টার-নেতৃত্বাধীন টিম প্রতিটি ধাপে স্বচ্ছতা, গোপনীয়তা ও দৃঢ় আইনি বিচারবুদ্ধির সাথে কাজ করে।",
+      ringText: "কৌশলগত আইনি উৎকর্ষতা ও ন্যায়বিচার প্রদানে আমাদের অঙ্গীকার • ",
+      imageAlt: "ন্যায়বিচারের প্রতীক হিসেবে দাঁড়িপাল্লা হাতে ব্রোঞ্জের লেডি জাস্টিস মূর্তি",
+    },
+    experienceStats: {
+      eyebrow: "প্রমাণিত চেম্বার্স কাঠামো",
+      heading: "দুই দেশে কৌশলগত আইনি উৎকর্ষতা প্রদান",
+      intro:
+        "লন্ডন ও ঢাকা—উভয় কার্যালয় থেকে যুক্তরাজ্যের আইনি মানদণ্ডের সাথে সহজলভ্য ও ক্লায়েন্ট-কেন্দ্রিক সেবা।",
+      stats: [
+        {
+          value: "০২",
+          label: "আন্তর্জাতিক কার্যালয়",
+          detail: "লন্ডন (E1 4UN) ও ঢাকা (কাকরাইল)",
+        },
+        {
+          value: "০৬+",
+          label: "প্রধান সেবার ক্ষেত্র",
+          detail: "ইমিগ্রেশন, রিফিউজাল, কর্পোরেট ও মামলা",
+        },
+        {
+          value: "UK Ltd",
+          label: "কোম্পানি গঠন",
+          detail: "কোম্পানিজ হাউস ফাইলিং ও রেজিস্টার্ড অফিস",
+        },
+        {
+          value: "সরাসরি",
+          label: "হোয়াটসঅ্যাপ ও ইমেইল ডেস্ক",
+          detail: "দ্রুত ও দিকনির্দেশিত পরামর্শ",
+        },
+      ],
+      industriesHeading: "আমরা কাদের সেবা দিই",
+      industries: [
+        "ইউকে ভিসা ও সেটেলমেন্ট আবেদনকারী",
+        "ভিসা রিফিউজাল ও আপিল ক্লায়েন্ট",
+        "আন্তর্জাতিক উদ্যোক্তা ও প্রতিষ্ঠাতা",
+        "যুক্তরাজ্য ও বাংলাদেশি ব্যবসায়িক প্রতিষ্ঠান",
+        "পরিবার ও ব্যক্তি পর্যায়ের ক্লায়েন্ট",
+        "কর্পোরেট ও কর কমপ্লায়েন্স ক্লায়েন্ট",
+      ],
     },
     companyFormation: {
       eyebrow: "কর্পোরেট ও ব্যবসায়িক সেবা",
@@ -556,7 +747,10 @@ export const TRANSLATIONS = {
       ],
     },
     contact: {
-      eyebrow: "যোগাযোগের তথ্য",
+      eyebrow: "যোগাযোগ করুন",
+      bannerHeading: "বিশেষজ্ঞ ইউকে আইনি বা কর্পোরেট সহায়তা প্রয়োজন?",
+      bannerBody:
+        "আপনি ভিসা রিফিউজাল সমস্যায় থাকুন, নতুন ইউকে ভিসার পরিকল্পনা করুন বা ইউকে লিমিটেড কোম্পানি চালু করতে চান—পরামর্শের জন্য হোয়াটসঅ্যাপে নক করুন বা ইমেইল করুন।",
       heading: "যোগাযোগ ও কার্যালয়ের ঠিকানা",
       intro:
         "লন্ডন বা ঢাকার কার্যালয়ে ফোন, হোয়াটসঅ্যাপ অথবা ইমেইলে যোগাযোগ করুন, কিংবা যেকোনো কার্যালয়ে সরাসরি আসুন।",
